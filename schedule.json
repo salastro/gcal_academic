@@ -1,0 +1,124 @@
+{
+    "Sunday": [
+        {
+            "course": "CIE 405",
+            "title": "Electric Machines",
+            "type": "Tutorial",
+            "start": "08:10",
+            "end": "11:00",
+            "location": "S033-D"
+        },
+        {
+            "course": "CIE 447",
+            "title": "Computer Networks",
+            "type": "Lecture",
+            "start": "11:10",
+            "end": "13:00",
+            "location": "G038B"
+        },
+        {
+            "course": "CIE 457",
+            "title": "Statistical Inference and Data Analysis",
+            "type": "Tutorial",
+            "start": "13:10",
+            "end": "16:00",
+            "location": "F001-D"
+        }
+    ],
+    "Monday": [
+        {
+            "course": "CIE 552",
+            "title": "Computer Vision",
+            "type": "Lecture",
+            "start": "08:10",
+            "end": "10:00",
+            "location": "F016-E"
+        },
+        {
+            "course": "CIE 457",
+            "title": "Statistical Inference and Data Analysis",
+            "type": "Lecture",
+            "start": "11:10",
+            "end": "13:00",
+            "location": "F016-E"
+        },
+        {
+            "course": "CIE 555",
+            "title": "Neural Networks and Deep Learning",
+            "type": "Tutorial",
+            "start": "13:10",
+            "end": "16:00",
+            "location": "G014-E"
+        }
+    ],
+    "Tuesday": [
+        {
+            "course": "CIE 555",
+            "title": "Neural Networks and Deep Learning",
+            "type": "Lecture",
+            "start": "08:10",
+            "end": "10:00",
+            "location": "F008-E"
+        },
+        {
+            "course": "CIE 405",
+            "title": "Electric Machines",
+            "type": "Lecture",
+            "start": "11:10",
+            "end": "13:00",
+            "location": "G008-B"
+        },
+        {
+            "course": "CIE 552",
+            "title": "Computer Vision",
+            "type": "Tutorial",
+            "start": "13:10",
+            "end": "16:00",
+            "location": "G014-E"
+        }
+    ],
+    "Wednesday": [
+        {
+            "course": "CIE 408",
+            "title": "Embedded Systems",
+            "type": "Tutorial",
+            "start": "08:10",
+            "end": "11:00",
+            "location": "G016-E"
+        },
+        {
+            "course": "CIE 447",
+            "title": "Computer Networks",
+            "type": "Tutorial",
+            "start": "13:10",
+            "end": "16:00",
+            "location": "G014-E"
+        }
+    ],
+    "Thursday": [
+        {
+            "course": "CIE 553",
+            "title": "Natural Language Processing",
+            "type": "Lecture",
+            "start": "09:10",
+            "end": "11:00",
+            "location": "F007-D"
+        },
+        {
+            "course": "CIE 408",
+            "title": "Embedded Systems",
+            "type": "Lecture",
+            "start": "11:10",
+            "end": "13:00",
+            "location": "F26-B4"
+        },
+        {
+            "course": "CIE 553",
+            "title": "Natural Language Processing",
+            "type": "Tutorial",
+            "start": "13:10",
+            "end": "16:00",
+            "location": "G016-E"
+        }
+    ]
+}

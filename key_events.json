@@ -1,0 +1,68 @@
+[
+    {
+        "title": "Add / Drop Period",
+        "start": "2026-02-08",
+        "end": "2026-02-13",
+        "color_id": "11"
+    },
+    {
+        "title": "Withdraw with W (General Education)",
+        "start": "2026-02-15",
+        "end": "2026-05-15",
+        "color_id": "5"
+    },
+    {
+        "title": "Withdraw with W (All Other Courses)",
+        "start": "2026-02-15",
+        "end": "2026-05-22",
+        "color_id": "5"
+    },
+    {
+        "title": "Midterm Exams (General Education)",
+        "start": "2026-03-23",
+        "end": "2026-03-27",
+        "color_id": "10"
+    },
+    {
+        "title": "Midterm Exams (All Courses)",
+        "start": "2026-03-28",
+        "end": "2026-04-05",
+        "color_id": "10"
+    },
+    {
+        "title": "Midterm Scores Posting Deadline",
+        "start": "2026-04-16",
+        "end": "2026-04-17",
+        "color_id": "7"
+    },
+    {
+        "title": "Second Midterm Exams",
+        "start": "2026-04-25",
+        "end": "2026-05-01",
+        "color_id": "10"
+    },
+    {
+        "title": "Last Day of Classes",
+        "start": "2026-05-21",
+        "end": "2026-05-22",
+        "color_id": "9"
+    },
+    {
+        "title": "Final Exams (General Education)",
+        "start": "2026-05-16",
+        "end": "2026-05-22",
+        "color_id": "9"
+    },
+    {
+        "title": "Final Exams (All Courses)",
+        "start": "2026-05-23",
+        "end": "2026-06-12",
+        "color_id": "9"
+    },
+    {
+        "title": "Grade Posting Deadline",
+        "start": "2026-06-14",
+        "end": "2026-06-15",
+        "color_id": "7"
+    }
+]
